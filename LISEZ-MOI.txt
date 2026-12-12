@@ -1,0 +1,17 @@
+MES SOMMETS 
+==================================
+
+Bienvenue dans votre carnet topographique personnel. Suivez ces quelques étapes pour démarrer et éviter tout doublon de dossier :
+
+1. Décompressez l'intégralité de cette archive sur votre ordinateur (ne lancez pas le fichier directement depuis le .zip).
+2. Ouvrez le fichier 'index.html' dans un navigateur récent (Chrome, Edge ou Brave recommandés pour la gestion des dossiers locaux).
+3. Cliquez sur le bouton '📁 Lier le dossier' en haut à droite et sélectionnez uniquement le dossier principal ('Mes_Sommets').
+   -> IMPORTANT : Arrêtez-vous bien à ce niveau ! N'entrez pas à l'intérieur du dossier 'album' au moment de la sélection, sinon l'application créera un second dossier 'album' en double.
+4. Vos photos et traces GPX sont maintenant synchronisées avec le dossier 'album/'. Vous pouvez commencer à ajouter vos sommets et consulter vos itinéraires.
+
+---
+BON À SAVOIR :
+- Sauvegarde : Toutes vos données et photos restent stockées localement dans ce dossier 'Mes_Sommets'. Pensez à en faire une copie de sauvegarde régulièrement.
+- Navigation : Si vous déplacez ce dossier sur votre ordinateur ou sur une clé USB, il vous suffira de cliquer à nouveau sur '📁 Lier le dossier' pour reconnecter votre album.
+
+Et surtout Joyeux Noël !!!
